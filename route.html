@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Route | 2027 East Coast Cycling Trip</title>
+<!-- 每個頁面都是獨立的 HTML；導覽列和頁尾在每頁都要同步修改 -->
+<style>
+:root{--sea:#0b4f6c;--deep:#082f40;--sun:#f28c28;--sand:#f7f3ea;--ink:#1d2a30;--line:#d8d2c4}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--sand);color:var(--ink);line-height:1.65}
+nav{position:sticky;top:0;z-index:9;background:var(--deep);display:flex;gap:20px;padding:14px 20px;overflow-x:auto;white-space:nowrap}
+nav a{color:#fff;text-decoration:none;font-size:.92rem}
+nav a:hover{color:var(--sun)}
+header{min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;padding:48px 8vw;color:#fff;
+ 
+ background:linear-gradient(160deg,#1b8aa8,var(--sea) 45%,var(--deep))}
+h1{font-size:clamp(2.4rem,8vw,5.5rem);line-height:1.05;margin-bottom:14px}
+h2{font-size:clamp(1.6rem,4vw,2.4rem);color:var(--sea);margin-bottom:8px}
+h3{margin-bottom:6px}
+.btn{display:inline-block;background:var(--sun);color:var(--deep);font-weight:700;padding:12px 26px;border-radius:40px;text-decoration:none;margin-top:20px;align-self:flex-start}
+section{max-width:960px;margin:auto;padding:64px 20px;border-bottom:1px solid var(--line)}
+.genre{display:block;color:#a65308;font-size:.85rem;font-weight:700;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px}
+.ph{background:#dce7ea;border:2px dashed #7fa3b0;border-radius:12px;aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:12px;color:var(--sea)}
+.wide{aspect-ratio:16/9;margin-top:24px}
+.day{border-left:4px solid var(--sun);padding:4px 0 24px 20px;margin-top:20px}
+.diary{background:#fffdf6;border:1px solid var(--line);padding:28px;font-family:Georgia,serif;margin-top:24px}
+details{background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin-top:12px}
+summary{cursor:pointer;font-weight:600}
+ul.check{list-style:none;margin-top:10px}
+footer{background:var(--deep);color:#cfe0e6;text-align:center;padding:36px 20px;font-size:.9rem}
+
+header{background:linear-gradient(#082f4000 35%,#082f40ee),url('images/p00.jpg') center/cover;text-shadow:0 1px 8px #000c}
+header .btn{text-shadow:none}
+img{max-width:100%;display:block}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin-top:12px}
+.photos img{width:100%;height:100%;max-height:420px;object-fit:cover;border-radius:10px}
+.stop{margin-top:32px}
+.stop.race h3::before{content:"🏁 "}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin-top:10px}
+.chips li{background:#fde3c4;border-radius:30px;padding:4px 12px;font-size:.88rem}
+.map{margin:24px auto;max-width:520px;background:#fff;border-radius:12px;padding:12px}
+.scroll{overflow-x:auto;margin-top:20px}
+table{width:100%;border-collapse:collapse;background:#fff}
+td,th{border:1px solid var(--line);padding:9px 12px;text-align:left}
+.price{font-size:2.2rem;font-weight:800;color:var(--sea)}
+.qr{display:flex;gap:20px;flex-wrap:wrap;margin-top:20px;text-align:center}
+.qr img{width:170px}
+.btn{margin-right:10px}
+figcaption{font-size:.9rem;margin-top:6px}
+
+nav a.on{color:var(--sun);font-weight:700}
+.pt{font-size:clamp(1.8rem,5vw,2.8rem);color:var(--sea);margin-bottom:8px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px;text-align:center}
+.facts b{display:block;font-size:1.7rem;color:var(--sea)}
+a.card{color:inherit;text-decoration:none;display:block;transition:transform .15s}
+a.card:hover{transform:translateY(-3px);border-color:var(--sun)}
+a.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:8px;margin-bottom:10px}
+.masonry{columns:3 240px;column-gap:12px;margin-top:20px}
+.masonry figure{break-inside:avoid;margin-bottom:12px}
+.masonry img{width:100%;border-radius:10px}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.jump a{background:var(--sea);color:#fff;padding:6px 16px;border-radius:30px;text-decoration:none;font-size:.9rem}
+.jump a:hover{background:var(--sun);color:var(--deep)}
+.video{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000;margin-top:24px}
+footer a{color:#fff}
+footer p+p{margin-top:6px}
+</style>
+</head>
+<body>
+<nav><a href="index.html">Home</a><a href="route.html" class="on">Route</a><a href="photos.html">Photos</a><a href="video.html">Video</a><a href="stories.html">Stories</a><a href="prepare.html">Prepare</a><a href="faq.html">FAQ</a><a href="join.html">Join</a></nav>
+<main>
+<!-- ========== The Route ========== -->
+<section id="route">
+<span class="genre">Genre: Itinerary / travel guide</span>
+<h1 class="pt">The Route</h1>
+<div class="jump"><a href="#day1">Day 1</a><a href="#day2">Day 2</a><a href="#day3">Day 3</a><a href="#day4">Day 4</a><a href="#day5">Day 5</a></div><div class="map"><img src="images/map.png" alt="Map of the five-day route: Hsinchu, Taitung, Sanxiantai, Ruisui, Hualien City"></div><div class="day" id="day1"><h3>Day 1 (Mon, Jan 4): Transfer Day, Hsinchu → Taitung by coach</h3><ul class="chips"><li>Depart NTHU</li><li>By freeway</li><li>Pinweixuan Rest Stop</li><li>Lunch</li><li>Arrive at hotel</li></ul><div class="stop"><h3>Pinweixuan Rest Stop</h3><p>Pinweixuan is a rest stop in Fangshan, Pingtung. Unlike an ordinary rest stop, it sits right on the coast with a wide ocean view. While you eat lunch you can walk on the pebble beach, stack stones and skim a few across the water.</p><div class="photos"><img src="images/p04.jpg" alt="Pinweixuan Rest Stop" loading="lazy"></div></div></div><div class="day" id="day2"><h3>Day 2 (Tue, Jan 5): Taitung → Sanxiantai</h3><ul class="chips"><li>Depart Taitung</li><li>Xiaoyeliu</li><li>Beach clean-up</li><li>Dulan (lunch)</li><li>Donghe (snack)</li><li>Flat time trial</li><li>Jinzun Rest Area</li><li>Chenggong</li><li>Sanxiantai</li></ul><div class="stop"><h3>Xiaoyeliu</h3><p>Next to Fugang Fishing Harbour, the coast here has been carved by the sea into wave-like rock formations. Because it looks so much like Yehliu on the north coast, it is called “Little Yehliu”.</p><div class="photos"><img src="images/p05.jpg" alt="Xiaoyeliu" loading="lazy"><img src="images/p06.jpg" alt="Xiaoyeliu" loading="lazy"></div></div><div class="stop"><h3>Shanyuan Beach Clean-up</h3><p>At the southern end of Dulan Bay, this is the only golden sand beach on the east coast. It curves gently, runs about one kilometre, and has coral reef at both ends.</p><div class="photos"><img src="images/p07.jpg" alt="Shanyuan Beach Clean-up" loading="lazy"><img src="images/p08.jpg" alt="Shanyuan Beach Clean-up" loading="lazy"></div></div><div class="stop"><h3>Lunch in Dulan</h3><p>Dulan is the largest indigenous community on the southern east coast, with Dulan Mountain behind it and the blue Pacific in front. Besides the county-listed Dulan Site, it has a rich intertidal zone and a distinctive Amis culture.</p><div class="photos"><img src="images/p09.jpg" alt="Lunch in Dulan" loading="lazy"><img src="images/p10.jpg" alt="Lunch in Dulan" loading="lazy"></div></div><div class="stop race"><h3>Flat Time Trial</h3><p>Enjoy the rush of riding flat out through quiet rice fields. Push past your own limit, give it everything, and win it for your team.</p><div class="photos"><img src="images/p11.jpg" alt="Flat Time Trial" loading="lazy"><img src="images/p12.jpg" alt="Flat Time Trial" loading="lazy"></div></div><div class="stop"><h3>Sanxiantai</h3><p>An eight-arch footbridge links Sanxiantai to the mainland. Legend says that when the Eight Immortals crossed the sea, three of them rested here and left their footprints behind — hence the name, which means “Three Immortals Terrace”.</p><div class="photos"><img src="images/p13.jpg" alt="Sanxiantai" loading="lazy"></div></div></div><div class="day" id="day3"><h3>Day 3 (Wed, Jan 6): Sanxiantai → Ruisui</h3><ul class="chips"><li>Depart Chenggong</li><li>Highway 11</li><li>Yuchang Highway</li><li>Yuchang hill climb</li><li>Yuli (lunch)</li><li>Route 193</li><li>Chunri Police Station</li><li>Ruisui</li></ul><div class="stop"><h3>Provincial Highway 11</h3><p>Highway 11 is the main road linking Hualien and Taitung. It runs about 168 kilometres, with spectacular coastal scenery the whole way — a long-time favourite among visitors.</p><div class="photos"><img src="images/p14.jpg" alt="Provincial Highway 11" loading="lazy"><img src="images/p15.jpg" alt="Provincial Highway 11" loading="lazy"></div></div><div class="stop"><h3>Yuchang Highway</h3><p>The Yuchang Highway links Yuli in Hualien with Changbin in Taitung, about 16.22 km. Its most remarkable feature is a 2,660-metre tunnel straight through the Coastal Range, cutting a two-hour drive down to minutes. The views along it are wide and dramatic, and you may even catch the local phenomenon of rain on the east side while the west stays sunny.</p><div class="photos"><img src="images/p16.jpg" alt="Yuchang Highway" loading="lazy"><img src="images/p17.jpg" alt="Yuchang Highway" loading="lazy"></div></div><div class="stop race"><h3>Yuchang Hill Climb</h3><p>Ride all the way up the Yuchang Highway! A 5 km timed section at an average gradient of 5.3%. Find your breathing, turn the pedals steadily, and the finish line is right there — a long, steady climb is perfect if you want to test yourself.</p><div class="photos"><img src="images/p18.jpg" alt="Yuchang Hill Climb" loading="lazy"></div></div><div class="stop"><h3>Yuli Town</h3><p>Yuli, once known as Pushige, sits in southern Hualien County in the middle of the East Rift Valley, between the Central Mountain Range and the Coastal Range.</p><div class="photos"><img src="images/p19.jpg" alt="Yuli Town" loading="lazy"></div></div><div class="stop"><h3>County Route 193</h3><p>Rice fields and mountains woven together along the road. Often called the most beautiful county road in Taiwan, it carries little traffic and is a long-standing favourite among cyclists.</p><div class="photos"><img src="images/p20.jpg" alt="County Route 193" loading="lazy"><img src="images/p21.jpg" alt="County Route 193" loading="lazy"></div></div><div class="stop"><h3>Chunri Police Station</h3><p>Chunri Police Station stands on County Route 193 in Chunri village, Yuli, Hualien. The Tropic of Cancer line painted on the ground runs exactly through the middle of the station. The sun above the entrance is an Amis motif representing the rising sun.</p><div class="photos"><img src="images/p22.jpg" alt="Chunri Police Station" loading="lazy"></div></div><div class="stop"><h3>Hoya Hot Spring</h3><p>A hot spring resort in Ruisui, with a water slide pool, a sauna and a cold-water swimming pool. After a soak here, everyone says the tiredness of the first three days just about disappears.</p><div class="photos"><img src="images/p23.jpg" alt="Hoya Hot Spring" loading="lazy"></div></div></div><div class="day" id="day4"><h3>Day 4 (Thu, Jan 7): Ruisui → Hualien City</h3><ul class="chips"><li>Depart Ruisui</li><li>Danong Dafu Forest</li><li>Guangfu Sugar Factory</li><li>Fenglin (lunch)</li><li>Dong Hwa University</li><li>Container Starbucks</li><li>Hualien City</li></ul><div class="stop"><h3>Danong Dafu Forest Park</h3><p>Taiwan's first lowland forest park, rich in wildlife: flowers in spring, fireflies and birds in summer, maple leaves in autumn and winter — a different face in every season.</p><div class="photos"><img src="images/p24.jpg" alt="Danong Dafu Forest Park" loading="lazy"><img src="images/p25.jpg" alt="Danong Dafu Forest Park" loading="lazy"></div></div><div class="stop"><h3>Dong Hwa University</h3><p>Known as the academic heart of the East Rift Valley, this comprehensive university is recognised for distinctive research and teaching. It sits in Hualien, a place of simple living and rich natural and cultural resources, with a campus that is a pleasure to ride through.</p><div class="photos"><img src="images/p26.jpg" alt="Dong Hwa University" loading="lazy"></div></div><div class="stop"><h3>Container Starbucks</h3><p>The Starbucks Hualien Bay store is Asia's first Starbucks built out of shipping containers, designed by the renowned Japanese architect Kengo Kuma.</p><div class="photos"><img src="images/p27.jpg" alt="Container Starbucks" loading="lazy"></div></div></div><div class="day" id="day5"><h3>Day 5 (Fri, Jan 8): Heading Home</h3><ul class="chips"><li>Hualien City hotel</li><li>Check out</li><li>Rented a Giant bike? Return it</li><li>Brought your own? Go your own way</li></ul></div>
+</section>
+</main>
+<footer>
+<p><strong>2027 East Coast Cycling Trip</strong> · NYCU Cycling Club × NTHU Cycling Club</p>
+<p>Contact: [email or Instagram of the organizers]</p>
+<p><a href="index.html">Home</a> · <a href="route.html">Route</a> · <a href="photos.html">Photos</a> · <a href="video.html">Video</a> · <a href="stories.html">Stories</a> · <a href="prepare.html">Prepare</a> · <a href="faq.html">FAQ</a> · <a href="join.html">Join</a></p>
+<p>Multigenre English Writing Final Project · 黃士恩 · 林珈生 · 張秉洵</p>
+</footer>
+</body>
+</html>
